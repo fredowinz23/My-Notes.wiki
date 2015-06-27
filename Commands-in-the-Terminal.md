@@ -18,7 +18,7 @@ git commit -m "Commit message"
 * Send changes to the master branch of your remote repository:
 ```
 git push
-``
+```
 
 * List the files you've changed and those you still need to add or commit:
 ```
