@@ -64,5 +64,8 @@ git merge <branchname>
 
 ```
 git fetch origin
+
+* Run this to get your repository from your github account.
+```
 git reset --hard origin/master
 ```
