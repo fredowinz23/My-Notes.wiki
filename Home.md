@@ -2,6 +2,8 @@ Welcome to the My-Notes wiki!
 
 ### Actinbox
 * [[ Commands in the Terminal ]]
-* [[Cloning]]
-* [[ Pushing ]]
-* [[ Docker ]]
+* [[Running docker if container already exist]]
+* [[ Fetching Upstream if still working on a branch ]]
+* [[ Push working branch ]]
+* [[ Creating a Pull Request ]]
+
