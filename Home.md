@@ -6,5 +6,5 @@ Welcome to the My-Notes wiki!
 * [[ Fetching Upstream if still working on a branch ]]
 * [[ Push working branch ]]
 * [[ Creating a Pull Request ]]
-* [[ Conflict  ]]
+* [[ Conflict When merging  ]]
 
