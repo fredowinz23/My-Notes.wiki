@@ -1,8 +1,8 @@
 ```
+git checkout dev
+git merge <working branch>
 git add -i
 git commit
-git push
-git checkout dev
 git push
 ```
 
