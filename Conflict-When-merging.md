@@ -13,6 +13,8 @@ check the file ang manually find the newest line
 <<<<<<< dev
 ```
 
+```
 git add -i
 git commit
 git push
+```
