@@ -12,7 +12,7 @@ check the file ang manually find the newest line
 
 <<<<<<< dev
 ```
-
+Update your local repository
 ```
 git add -i
 git commit
