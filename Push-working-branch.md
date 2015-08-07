@@ -1,5 +1,5 @@
 ```
-git add -i
-git commit
-git push
+$ git add -i
+$ git commit
+$ git push
 ```
