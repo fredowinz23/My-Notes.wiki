@@ -1,4 +1,6 @@
-Create the branch on your local machine and switch in this branch :
+Create the branch on your local machine and switch in this branch :+1: 
+
+First make sure your dev is updated
 
 ```
 $ git checkout -b [name_of_your_new_branch]
