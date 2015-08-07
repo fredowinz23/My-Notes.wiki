@@ -7,4 +7,5 @@ Welcome to the My-Notes wiki!
 * [[ Push working branch ]]
 * [[ Creating a Pull Request ]]
 * [[ Conflict When merging  ]]
+* [[ Create new branch and automatically checkout and create a branch on your account using terminal]]
 
