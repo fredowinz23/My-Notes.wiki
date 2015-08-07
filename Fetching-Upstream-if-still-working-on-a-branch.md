@@ -1,5 +1,5 @@
 ```
-git fetch upstream
-git merge upstream/dev
-git merge dev
+$ git fetch upstream
+$ git merge upstream/dev
+$ git merge dev
 ```
