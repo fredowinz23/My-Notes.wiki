@@ -5,3 +5,17 @@
 * **Image** - An image is an ordered collection of root filesystem changes and the corresponding execution parameters for use within a container runtime. Images are read-only.
 
 * **Container** - A container is an active (or inactive if exited) stateful instantiation of an image.
+
+* **pyenv** - 
+
+* **postgre** -  
+
+* **pip** -  
+
+* **sudo** -  
+
+* **.bashrc** -  
+
+* **python** -  
+
+* **django** - 
