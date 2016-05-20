@@ -9,3 +9,6 @@ Welcome to the My-Notes wiki!
 * [[ Conflict When merging  ]]
 * [[ Create new branch and automatically checkout and create a branch on your account using terminal]]
 
+### References
+* Git
+ * https://git-scm.com/docs/
