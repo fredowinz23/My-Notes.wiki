@@ -71,3 +71,15 @@ $ git fetch origin
 ```
 $ git reset --hard origin/master
 ```
+
+* Delete branch from origin
+
+```
+$ git push origin --delete <branch name>
+```
+
+* Revert changes
+
+```
+$ git checkout -p
+```
